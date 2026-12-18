@@ -1,5 +1,5 @@
 # Team Members
-- Saihi Souad
-- Drioueche Yasmine Riham
-- Kadri Amira
-- Belouadeh Iness
+Saihi Souad (souad20saihi1-ctrl)
+Drioueche Yasmine Riham (qydrioueche-Yas)
+Kadri Amira (qakadri-spec)
+Belouadeh Iness (inessa9002)
